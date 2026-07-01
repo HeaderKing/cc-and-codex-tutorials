@@ -1,0 +1,24 @@
+# Project-level Codex example config.
+# Copy the parts you need into a real project after reviewing security impact.
+
+model = "gpt-5.5"
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+web_search = "cached"
+model_reasoning_effort = "high"
+personality = "pragmatic"
+
+[features]
+hooks = true
+multi_agent = true
+fast_mode = true
+memories = false
+
+[windows]
+sandbox = "elevated"
+
+[shell_environment_policy]
+include_only = ["PATH", "HOME", "USERPROFILE", "TEMP", "TMP"]
+
+[tui.keymap.global]
+open_transcript = "ctrl-t"
